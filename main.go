@@ -1,7 +1,5 @@
 package main
 
-import "fmt"
-
-func main()  {
-    fmt.Println("Hello")
-}
+const USDToEUR = 0.84
+const USDToRUB = 77.18
+const EURToRUB = USDToRUB / USDToEUR
